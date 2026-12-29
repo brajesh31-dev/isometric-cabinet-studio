@@ -1,0 +1,2 @@
+# Security
+The model only accepts allowlisted fictional scene and bounded integer cell coordinates. SVG elements use namespace DOM and numeric attributes; displayed coordinates use textContent. No accounts, credentials, uploads, personal data, persistent storage or external runtime calls. Report reproducible concerns through repository security option if available or a minimal issue without private information. Include affected commit/browser/synthetic state. Pinned tooling and scoped deployment permissions used; no exhaustive security guarantee.
