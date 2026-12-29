@@ -1,0 +1,2 @@
+# Contributing
+Keep scenes virtual, independently authored and symbolic. Do not add real fabrication, engineering, construction guidance, material claims or copied assets. Changes to view projection or neighbor exposure require updated independent model oracle and actual SVG geometry fixture, not weakened tests. Preserve native grid semantics, text receipts, and explicit limitations. Run model and browser tests before proposing changes. No release/license authority implied.
