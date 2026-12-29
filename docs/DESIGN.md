@@ -1,0 +1,4 @@
+# Object-first editorial identity
+Walnut, warm cream, amber and muted blue establish original miniature object plates. All graphics are generated from explicit synthetic coordinates, not photography or physical plans. Large serif headline and compact labels contrast the dark cover and pale archive specimens; each original arrangement has its own plate and separate cover/mark.
+The actual bench pairs a native 3×3 editable layer lattice with a stylized projected cabinet. Selected layer is independent of viewpoint; the geometry receipt shows original occupied coordinates and exact camera-facing neighbor-exposed candidate count. At narrow widths the two panes stack naturally.
+The public official Framer Stillroom listing informed broad object-first portfolio hierarchy only, with no copied source, design layout, photos or fonts.
