@@ -1,0 +1,2 @@
+# Original work and limits
+Isometric Cabinet Studio is fictional. All original SVG plates, independent source and editorial narrative were authored for this project. Official Framer Stillroom listing informed broad object-first editorial hierarchy only. No proprietary source, exact layout, art, fonts or text copied. No physical objects, construction, fabrication, commercial clients, audio, license grant, release or package publication.
